@@ -10,7 +10,7 @@ on:
       IMG_URL:
         description: 'URL to recovery/boot image'
         required: true
-        default: 'https://github.com/momo54181/action_build_twrp_device_tree/raw/main/recovery.img'
+        default: 'https://raw.githubusercontent.com/cjy0812/T50-TWRP_device_tree/refs/heads/master/boot_a.bin'
 
 jobs:
   generate-device-tree:
@@ -34,7 +34,7 @@ jobs:
         
     - name: Install TWRP generator
       run: |
-        pip3 install --upgrade twrpdtgen
+        uv pip install --upgrade twrpdtgen
         
     - name: Download recovery image
       run: |
